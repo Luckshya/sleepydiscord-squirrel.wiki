@@ -49,7 +49,7 @@ class CDiscord
 	{	
 		print("A message is received by Discord connection at ID: " + connID);	
 	}	
-}	
+}
 function onDiscord_Ready(session)	
 {	
 	if(sessions.rawin(session.ConnID))	
