@@ -33,7 +33,7 @@ class CDiscord
 		
 	function sendEmbed(channelID, embed)	
 	{	
-		session.MessageEmbed(channelID, embed);	
+		session.MessageEmbed(channelID, "content here", embed);	
 	}	
 		
 	function onReady()	
