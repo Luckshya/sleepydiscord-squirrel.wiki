@@ -31,9 +31,9 @@ class CDiscord
 		session.Message(channelID, message);	
 	}	
 		
-	function sendEmbed(channelID, embed)	
+	function sendEmbed(channelID, content, embed)	
 	{	
-		session.MessageEmbed(channelID, "content here", embed);	
+		session.MessageEmbed(channelID, content, embed);	
 	}	
 		
 	function onReady()	
@@ -42,7 +42,7 @@ class CDiscord
 		embed.SetTitle("Title");	
 		embed.SetDescription("Description");	
 			
-		sendEmbed(channels["general"], embed);	
+		sendEmbed(channels["general"], "content here", embed);	
 	}	
 		
 	function onMessage(channelID, author, authorNick, authorID, roles, message)	
@@ -66,7 +66,6 @@ function onDiscord_Message(session, channelID, author, authorNick, authorID, rol
 		session_s.onMessage(channelID, author, authorNick, authorID, roles, message);	
 	}	
 }	
-local myDiscord = null;	
-myDiscord = CDiscord();	
+myDiscord <- CDiscord();	
 myDiscord.Connect("token");	
 //Important: Please use `::` (Global scope operator) to access global variables inside `CDiscord` class.
