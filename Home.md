@@ -9,6 +9,7 @@
 ## [Session](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session)
 * [Message](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_Message)
 * [MessageEmbed](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_MessageEmbed)
+* [EditChannel](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_EditChannel)
 * [SetActivity](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_SetActivity)
 * [GetRoleName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_GetRoleName)
 ## [Embed](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedTable)
