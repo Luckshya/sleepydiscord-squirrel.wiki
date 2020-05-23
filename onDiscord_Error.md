@@ -8,4 +8,4 @@ Custom Error logger for discord session.
 ## Parameters
 * `session` - [`Session`](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session)
 * `errorCode` - `int`
-* `errorMessage` = `int`
+* `errorMessage` - `int`
