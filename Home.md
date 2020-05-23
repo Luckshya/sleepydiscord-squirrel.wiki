@@ -5,6 +5,9 @@
 # Events
 * [onDiscord_Ready](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Ready)
 * [onDiscord_Message](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Message)
+* [onDiscord_Error](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Error)
+* [onDiscord_Disconnect](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Disconnect)
+* [onDiscord_Quit](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Quit)
 # [SqDiscord](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/SqDiscord)
 ## [Session](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session)
 * [Message](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_Message)
@@ -12,6 +15,8 @@
 * [EditChannel](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_EditChannel)
 * [SetActivity](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_SetActivity)
 * [GetRoleName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_GetRoleName)
+* [ConnID](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_ConnID)
+* [ErrorEventEnabled](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_ErrorEventEnabled)
 ## [Embed](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedTable)
 ### [Embed](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed)
 * [SetTitle](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetTitle)
