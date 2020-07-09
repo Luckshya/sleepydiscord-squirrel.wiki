@@ -1,66 +1,72 @@
 # Welcome to the sleepydiscord-squirrel wiki!
 
-# Global Functions
-* [Regex_Match](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Regex_Match)
-# Events
-* [onDiscord_Ready](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Ready)
-* [onDiscord_Message](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Message)
-* [onDiscord_Error](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Error)
-* [onDiscord_Disconnect](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Disconnect)
-* [onDiscord_Quit](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/onDiscord_Quit)
-# [SqDiscord](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/SqDiscord)
-## [Session](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session)
-* [Message](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_Message)
-* [MessageEmbed](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_MessageEmbed)
-* [EditChannel](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_EditChannel)
-* [SetActivity](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_SetActivity)
-* [GetRoleName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_GetRoleName)
-* [ConnID](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_ConnID)
-* [ErrorEventEnabled](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Session_ErrorEventEnabled)
-## [Embed](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedTable)
-### [Embed](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed)
-* [SetTitle](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetTitle)
-* [SetType](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetType)
-* [SetDescription](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetDescription)
-* [SetURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetURL)
-* [SetTimestamp](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetTimestamp)
-* [SetColor](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetColor)
-* [SetFooter](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetFooter)
-* [SetImage](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetImage)
-* [SetThumbnail](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetThumbnail)
-* [SetVideo](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetVideo)
-* [SetProvider](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetProvider)
-* [SetAuthor](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_SetAuthor)
-* [AddField](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Embed_AddField)
-### [EmbedFooter](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedFooter)
-* [SetText](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedFooter_SetText)
-* [SetIconURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedFooter_SetIconURL)
-* [SetIconProxyURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedFooter_SetIconProxyURL)
-### [EmbedImage](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage)
-* [SetURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage_SetURL)
-* [SetProxyURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage_SetProxyURL)
-* [SetHeight](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage_SetHeight)
-* [SetWidth](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedImage_SetWidth)
-### [EmbedThumbnail](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedThumbnail)
-* [SetURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedThumbnail_SetURL)
-* [SetProxyURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedThumbnail_SetProxyURL)
-* [SetHeight](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedThumbnail_SetHeight)
-* [SetWidth](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedThumbnail_SetWidth)
-### [EmbedVideo](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedVideo)
-* [SetURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedVideo_SetURL)
-* [SetHeight](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedVideo_SetHeight)
-* [SetWidth](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedVideo_SetWidth)
-### [EmbedProvider](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedProvider)
-* [SetName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedProvider_SetName)
-* [SetURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedProvider_SetURL)
-### [EmbedAuthor](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor)
-* [SetName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor_SetName)
-* [SetURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor_SetURL)
-* [SetIconURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor_SetIconURL)
-* [SetIconProxyURL](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedAuthor_SetIconProxyURL)
-### [EmbedField](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField)
-* [SetName](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField_SetName)
-* [SetValue](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField_SetValue)
-* [SetInline](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/EmbedField_SetInline)
+---
 
-### [Example Code](https://github.com/Luckshya/sleepydiscord-squirrel/wiki/Example-Code)
+## Global Functions
+
+* [Regex_Match](Function.Regex_Match)
+
+---
+
+## Constants
+
+- `enum` [SqDiscordEvent](Enum.SqDiscordEvent)
+- `enum` [SqDiscordChanType](Enum.SqDiscordChanType)
+- `enum` [SqDiscordMsgType](Enum.SqDiscordMsgType)
+
+---
+
+## Discord Types
+
+* `table` SqDiscord
+
+    * `class` [Session](Class.SqDiscord.Session)
+    * `class` [Guild](Class.SqDiscord.Guild)
+    * `class` [Channel](Class.SqDiscord.Channel)
+    * `class` [User](Class.SqDiscord.User)
+    * `class` [ServerMember](Class.SqDiscord.ServerMember)
+    * `class` [Role](Class.SqDiscord.Role)
+    * `class` [Message](Class.SqDiscord.Message)
+    * `table` [Embed](Table.SqDiscord.Embed)
+
+---
+
+## Discord Session Events
+
+* Update Event 
+	* `Function` [onDiscordUpdate](Event.SqDiscord.onDiscordUpdate)
+
+* Generic Events (not called directly - just available for arguments information)
+
+	* `Function` [Ready](Event.SqDiscord.Session.Ready)
+	* `Function` [Error](Event.SqDiscord.Session.Error)
+	* `Function` [Message](Event.SqDiscord.Session.Message)
+	* `Function` [Disconnect](Event.SqDiscord.Session.Disconnect)
+	* `Function` [Quit](Event.SqDiscord.Session.Quit)
+
+* Cache Events (not called directly - just available for arguments information)
+
+	* `Function` [Server](Event.SqDiscord.Session.Server)
+	* `Function` [ServerEdit](Event.SqDiscord.Session.ServerEdit)
+	* `Function` [ServerDelete](Event.SqDiscord.Session.ServerDelete)
+	* `Function` [Member](Event.SqDiscord.Session.Member)
+	* `Function` [MemberEdit](Event.SqDiscord.Session.MemberEdit)
+	* `Function` [MemberRemove](Event.SqDiscord.Session.MemberRemove)
+	* `Function` [Channel](Event.SqDiscord.Session.Channel)
+	* `Function` [ChannelEdit](Event.SqDiscord.Session.ChannelEdit)
+	* `Function` [ChannelDelete](Event.SqDiscord.Session.ChannelDelete)
+	* `Function` [Role](Event.SqDiscord.Session.Role)
+	* `Function` [RoleEdit](Event.SqDiscord.Session.RoleEdit)
+	* `Function` [RoleDelete](Event.SqDiscord.Session.RoleDelete)
+	* `Function` [UserEdit](Event.SqDiscord.Session.UserEdit)
+
+---
+
+## Example Code (with internal cache enabled)
+* [Discord Session](ExampleCode.1)
+
+---
+
+## Example Code (with internal cache disabled)
+* [Discord Session](ExampleCode.2.1)
+* [Cache Code](ExampleCode.2.2)
